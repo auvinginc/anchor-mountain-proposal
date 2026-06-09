@@ -208,7 +208,7 @@ export default function Proposal() {
             </div>
           </div>
 
-          <p className="pay-note reveal">Payment is made by e-transfer to au@auving.com.</p>
+          <p className="pay-note reveal">Payment is made by e-transfer to <strong>au@auving.com</strong>.</p>
 
           <span className="sub-label reveal">Client-Side Platform Costs</span>
           <div className="platform-card reveal">
@@ -343,7 +343,7 @@ export default function Proposal() {
         .body-lg {
           font-size: clamp(15px, 2vw, 17px);
           font-weight: 300;
-          color: #c4c4c4;
+          color: #e0e0e0;
           line-height: 1.8;
           margin-bottom: 18px;
         }
@@ -351,7 +351,7 @@ export default function Proposal() {
         .body {
           font-size: clamp(13px, 1.8vw, 15px);
           font-weight: 300;
-          color: #a8a8a8;
+          color: #d0d0d0;
           line-height: 1.8;
           margin-bottom: 16px;
         }
@@ -376,7 +376,7 @@ export default function Proposal() {
         .note-text {
           font-size: 14px;
           font-weight: 300;
-          color: #b0b0b0;
+          color: #d8d8d8;
           line-height: 1.7;
         }
 
@@ -403,7 +403,7 @@ export default function Proposal() {
         .scope-card p {
           font-size: 13px;
           font-weight: 300;
-          color: #a8a8a8;
+          color: #d0d0d0;
           line-height: 1.65;
         }
 
@@ -446,7 +446,7 @@ export default function Proposal() {
           font-size: 13px;
           font-weight: 300;
           font-style: normal;
-          color: #8a8a8a;
+          color: #c0c0c0;
           line-height: 1.6;
         }
 
@@ -508,7 +508,7 @@ export default function Proposal() {
         .pay-desc {
           font-size: 12px;
           font-weight: 300;
-          color: #a8a8a8;
+          color: #d0d0d0;
           line-height: 1.6;
         }
 
@@ -516,7 +516,7 @@ export default function Proposal() {
           margin-top: 16px;
           font-size: 13px;
           font-weight: 300;
-          color: #a8a8a8;
+          color: #d0d0d0;
           letter-spacing: 0.01em;
         }
 
@@ -538,7 +538,7 @@ export default function Proposal() {
         .platform-desc {
           font-size: 13px;
           font-weight: 300;
-          color: #a8a8a8;
+          color: #d0d0d0;
           line-height: 1.6;
         }
 
@@ -555,7 +555,7 @@ export default function Proposal() {
           border-left: 2px solid #c9a84c;
           font-size: 14px;
           font-weight: 300;
-          color: #b0b0b0;
+          color: #d8d8d8;
           line-height: 1.7;
         }
 
@@ -594,7 +594,7 @@ export default function Proposal() {
           padding: 18px 22px;
           font-size: 13px;
           font-weight: 300;
-          color: #a8a8a8;
+          color: #d0d0d0;
           line-height: 1.65;
         }
 
@@ -627,7 +627,7 @@ export default function Proposal() {
         .hww-text {
           font-size: 13px;
           font-weight: 300;
-          color: #a8a8a8;
+          color: #d0d0d0;
           line-height: 1.6;
         }
 
