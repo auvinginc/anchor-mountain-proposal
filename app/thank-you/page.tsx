@@ -13,7 +13,7 @@ export default function ThankYou() {
       tl.from(".ty-image", { opacity: 0, scale: 1.08, duration: 2.6 })
         .from(".ty-overlay", { opacity: 0, duration: 2 }, "-=2.2")
         .from(".ty-mist", { opacity: 0, duration: 3 }, "-=1.8")
-        .from(".ty-line-1", { opacity: 0, y: 24, duration: 1.6 }, "-=1.2")
+        .from(".ty-line-1", { opacity: 0, y: 24, duration: 1.6 }, "-=2")
         .from(".ty-line-2", { opacity: 0, y: 24, duration: 1.6 }, "-=1")
         .from(".ty-rule", { scaleX: 0, duration: 1.4 }, "-=0.8")
         .from(".ty-line-3", { opacity: 0, y: 16, duration: 1.4 }, "-=0.6")
