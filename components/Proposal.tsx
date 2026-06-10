@@ -30,33 +30,84 @@ export default function Proposal() {
 
   return (
     <div ref={root} className="proposal">
-      {/* ENGAGEMENT */}
-      <section className="section">
+      {/* SCOPE */}
+      <section className="section section-alt">
         <div className="container">
-          <span className="eyebrow reveal">01 &nbsp;/&nbsp; The Engagement</span>
-          <h2 className="display reveal">The build begins here.</h2>
-          <p className="body-lg reveal">
+          <span className="eyebrow reveal">01 &nbsp;/&nbsp; Scope of Work</span>
+          <h2 className="display reveal">What Auving builds.</h2>
+          <p className="body reveal">
             Following the executive summary shared with you, this proposal
             formalizes the scope, investment, and timeline for the Anchor
-            Mountain website build. The vision is aligned. The direction is
-            clear. This document covers what gets built, what it costs, and what
-            happens next.
+            Mountain website build.
           </p>
-          <p className="body reveal">
-            Auving Integrated Intelligence Inc. is engaged to design, build, and
-            launch the Anchor Mountain website. A complete brand world built to
-            tell the story of the People Equity model, attract the right
-            builders and capital partners, and establish Anchor Mountain&apos;s
-            digital presence at the quality its brand deserves.
-          </p>
-          <p className="body reveal">
-            The website launches as a complete, premium brand experience across
-            five pages. It is designed from day one as a living platform. As the
-            brand grows, new ideas develop, and additional phases come online,
-            all additions beyond the initial scope are handled through the
-            ongoing monthly partnership. The site grows with the business. The
-            relationship is long-term.
-          </p>
+          <div className="scope-grid">
+            <div className="scope-card reveal">
+              <h3>Brand Design System</h3>
+              <p>
+                The complete visual foundation. Every colour, font, and detail
+                crafted so the site looks and feels like a premium brand from
+                the first second.
+              </p>
+            </div>
+            <div className="scope-card reveal">
+              <h3>The Homepage</h3>
+              <p>
+                A cinematic experience that tells the entire Anchor Mountain
+                story the moment someone arrives. Built to make people feel
+                something, not just read.
+              </p>
+            </div>
+            <div className="scope-card reveal">
+              <h3>The Builders</h3>
+              <p>
+                Every founder presented through their transformation. Who they
+                were, who they became, and what they are building now. The proof
+                of the model, told through real people.
+              </p>
+            </div>
+            <div className="scope-card reveal">
+              <h3>The Companies</h3>
+              <p>
+                All six companies presented as stories rather than logos on a
+                page. This does the work of a pitch deck and an in-person tour,
+                available to the right person anytime, anywhere.
+              </p>
+            </div>
+            <div className="scope-card reveal">
+              <h3>The Philosophy</h3>
+              <p>
+                Your founder manifesto, written properly and presented as the
+                heart of the brand. The belief system behind everything Anchor
+                Mountain is building.
+              </p>
+            </div>
+            <div className="scope-card reveal">
+              <h3>Join the Harbour</h3>
+              <p>
+                A real application system, not a contact form. It shows whether
+                the harbour is open, guides builders and investors down the right
+                path, and captures every serious inquiry in one organized place
+                so nothing is ever missed.
+              </p>
+            </div>
+            <div className="scope-card reveal">
+              <h3>The Words</h3>
+              <p>
+                Every line on the site written to sound like Anchor Mountain.
+                Founder stories, company descriptions, and the messaging that
+                carries the brand.
+              </p>
+            </div>
+            <div className="scope-card reveal">
+              <h3>Built to Be Found</h3>
+              <p>
+                The site is engineered to show up in Google and, just as
+                importantly, in AI tools like ChatGPT. When someone asks about
+                Anchor Mountain or the space it operates in, the site is built to
+                be the answer.
+              </p>
+            </div>
+          </div>
           <div className="note reveal">
             <span className="note-label">Living Platform</span>
             <span className="note-text">
@@ -70,94 +121,10 @@ export default function Proposal() {
         </div>
       </section>
 
-      {/* SCOPE */}
-      <section className="section section-alt">
-        <div className="container">
-          <span className="eyebrow reveal">02 &nbsp;/&nbsp; Scope of Work</span>
-          <h2 className="display reveal">What Auving builds.</h2>
-          <p className="body reveal">
-            Everything below is included in the Phase 1 engagement. This proposal
-            captures scope at a level that is clear and agreed upon between both
-            parties.
-          </p>
-          <div className="scope-grid">
-            <div className="scope-card reveal">
-              <h3>Brand Design System</h3>
-              <p>
-                Full colour token system, typography scale, component library,
-                and motion principles. The visual foundation every page is built
-                on.
-              </p>
-            </div>
-            <div className="scope-card reveal">
-              <h3>Home: 9 Sections</h3>
-              <p>
-                The full brand story. The Belief, The Environment, The Origin,
-                The Anchor and The Mountain, The Builders, The Companies, The
-                Standard, and The Invitation. Cinematic scroll animations
-                throughout.
-              </p>
-            </div>
-            <div className="scope-card reveal">
-              <h3>The Builders</h3>
-              <p>
-                Transformation gallery with all seven founder profiles.
-                Photography-led. Written stories. Built Here film placeholders
-                designed and integrated for each founder.
-              </p>
-            </div>
-            <div className="scope-card reveal">
-              <h3>The Companies</h3>
-              <p>
-                All six operating companies presented as stories, not assets.
-                This section does the work of a pitch deck and an in-person tour,
-                built into the site. The Crew spotlight series integrated within
-                each.
-              </p>
-            </div>
-            <div className="scope-card reveal">
-              <h3>The Philosophy</h3>
-              <p>
-                Your full founder manifesto. Written by Auving through a recorded
-                conversation with you. Portrait film placeholder designed.
-              </p>
-            </div>
-            <div className="scope-card reveal">
-              <h3>Join the Harbour</h3>
-              <p>
-                Harbour Status indicator. Two-path entry. Builder application and
-                investor inquiry forms. A structured application database to
-                house every submission, built from the start so the process
-                scales and promising applicants can be routed into SABI as the
-                development pathway as the harbour grows. Email routing and
-                branded confirmation.
-              </p>
-            </div>
-            <div className="scope-card reveal">
-              <h3>Copy Writing</h3>
-              <p>
-                All pages written to brand voice guidelines. Builder card
-                stories. Company section copy. Email templates. Written by
-                Auving.
-              </p>
-            </div>
-            <div className="scope-card reveal">
-              <h3>Build, SEO, AEO/GEO and Launch</h3>
-              <p>
-                Complete technical build, mobile responsive, standard SEO, and
-                AEO/GEO, AI Engine Optimization, so Anchor Mountain is found and
-                accurately represented across both traditional and AI-powered
-                search. Built for where the world is going.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* INVESTMENT */}
       <section className="section">
         <div className="container">
-          <span className="eyebrow reveal">03 &nbsp;/&nbsp; Investment &amp; Timeline</span>
+          <span className="eyebrow reveal">02 &nbsp;/&nbsp; Investment &amp; Timeline</span>
 
           <div className="invest-table reveal">
             <div className="invest-row invest-head">
@@ -172,11 +139,11 @@ export default function Proposal() {
                   website across five pages.
                 </em>
               </span>
-              <span className="invest-amount">$23,800</span>
+              <span className="invest-amount">$23,800 + GST</span>
             </div>
             <div className="invest-row">
               <span>
-                <strong>Monthly Partnership Retainer</strong>
+                <strong>Monthly Retainer</strong>
                 <em>
                   Ongoing management, updates, and site growth. Begins the month
                   after launch. Additional phases, features, and integrations
@@ -184,7 +151,7 @@ export default function Proposal() {
                   ready.
                 </em>
               </span>
-              <span className="invest-amount">$1,000 / month</span>
+              <span className="invest-amount">$1,400 / month</span>
             </div>
           </div>
 
@@ -192,7 +159,7 @@ export default function Proposal() {
           <div className="pay-row">
             <div className="pay-card reveal">
               <span className="pay-pct">5%</span>
-              <span className="pay-label">Deposit of $1,190</span>
+              <span className="pay-label">Deposit of $1,249.5</span>
               <span className="pay-desc">
                 Due on signing. Signals the start of the engagement and activates
                 the build immediately.
@@ -200,15 +167,14 @@ export default function Proposal() {
             </div>
             <div className="pay-card reveal">
               <span className="pay-pct">95%</span>
-              <span className="pay-label">Balance of $22,610</span>
+              <span className="pay-label">Balance of $23,740.5</span>
               <span className="pay-desc">
-                Due on site launch. Full balance settled on final delivery and
-                handoff.
+                Full balance due on site launch.
               </span>
             </div>
           </div>
 
-          <p className="pay-note reveal">Payment is made by e-transfer to <strong>au@auving.com</strong>.</p>
+          <p className="pay-note reveal">Make payments by e-transfer to <strong>au@auving.com</strong>.</p>
 
           <span className="sub-label reveal">Client-Side Platform Costs</span>
           <div className="platform-card reveal">
@@ -233,55 +199,10 @@ export default function Proposal() {
         </div>
       </section>
 
-      {/* WHAT WE NEED */}
+      {/* HOW WE WORK */}
       <section className="section section-alt">
         <div className="container">
-          <span className="eyebrow reveal">04 &nbsp;/&nbsp; What We Need</span>
-          <h2 className="display reveal">From Anchor Mountain.</h2>
-          <p className="body reveal">
-            Auving handles design, build, and copy. To launch at the level this
-            brand deserves, the following are needed from the Anchor Mountain
-            side.
-          </p>
-          <div className="asset-list">
-            <div className="asset-row reveal">
-              <span className="asset-num">01</span>
-              <p>
-                <strong>Photography and Videography.</strong> Professional
-                on-site photography of each founder at their company in their
-                actual work environment. No staged or studio shots. Videographer
-                for the Built Here film series, likely Devan.
-              </p>
-            </div>
-            <div className="asset-row reveal">
-              <span className="asset-num">02</span>
-              <p>
-                <strong>The Manifesto Conversation.</strong> One recorded
-                conversation with you speaking freely about the philosophy, the
-                origin story, and the Anchor model. Auving shapes this into the
-                Philosophy page copy.
-              </p>
-            </div>
-            <div className="asset-row reveal">
-              <span className="asset-num">03</span>
-              <p>
-                <strong>Founder Story Information.</strong> A brief conversation
-                with each founder covering who they were before Anchor Mountain,
-                what changed, and what they are building now. Auving writes the
-                final content.
-              </p>
-            </div>
-            <div className="asset-row reveal">
-              <span className="asset-num">04</span>
-              <p>
-                <strong>Brand Assets and Company Information.</strong> Anchor
-                Mountain logo in vector format. Logos and basic information for
-                all six operating companies.
-              </p>
-            </div>
-          </div>
-
-          <span className="sub-label reveal">How We Work</span>
+          <span className="eyebrow reveal">03 &nbsp;/&nbsp; How We Work</span>
           <div className="hww-grid">
             <div className="hww-card reveal">
               <span className="hww-title">Everything is yours.</span>
@@ -294,7 +215,7 @@ export default function Proposal() {
               <span className="hww-title">The deposit simply gets us going.</span>
               <span className="hww-text">
                 The 5% confirms the go-ahead and starts the build. The balance is
-                settled at launch, with no surprises in between.
+                settled at launch.
               </span>
             </div>
           </div>
@@ -323,7 +244,7 @@ export default function Proposal() {
 
         .eyebrow {
           display: block;
-          font-size: 11px;
+          font-size: 13px;
           font-weight: 700;
           letter-spacing: 0.22em;
           color: #c9a84c;
@@ -341,7 +262,7 @@ export default function Proposal() {
         }
 
         .body-lg {
-          font-size: clamp(15px, 2vw, 17px);
+          font-size: clamp(17px, 2.2vw, 19px);
           font-weight: 300;
           color: #e0e0e0;
           line-height: 1.8;
@@ -349,7 +270,7 @@ export default function Proposal() {
         }
 
         .body {
-          font-size: clamp(13px, 1.8vw, 15px);
+          font-size: clamp(15px, 2vw, 17px);
           font-weight: 300;
           color: #d0d0d0;
           line-height: 1.8;
@@ -374,7 +295,7 @@ export default function Proposal() {
         }
 
         .note-text {
-          font-size: 14px;
+          font-size: 16px;
           font-weight: 300;
           color: #d8d8d8;
           line-height: 1.7;
@@ -394,14 +315,14 @@ export default function Proposal() {
         }
 
         .scope-card h3 {
-          font-size: 15px;
+          font-size: 17px;
           font-weight: 600;
           color: #ffffff;
           margin-bottom: 8px;
         }
 
         .scope-card p {
-          font-size: 13px;
+          font-size: 15px;
           font-weight: 300;
           color: #d0d0d0;
           line-height: 1.65;
@@ -443,7 +364,7 @@ export default function Proposal() {
 
         .invest-row em {
           display: block;
-          font-size: 13px;
+          font-size: 15px;
           font-weight: 300;
           font-style: normal;
           color: #c0c0c0;
@@ -451,7 +372,7 @@ export default function Proposal() {
         }
 
         .invest-amount {
-          font-size: 16px;
+          font-size: 18px;
           font-weight: 600;
           color: #c9a84c;
           white-space: nowrap;
@@ -465,7 +386,7 @@ export default function Proposal() {
 
         .sub-label {
           display: block;
-          font-size: 10px;
+          font-size: 12px;
           font-weight: 700;
           letter-spacing: 0.22em;
           color: #c9a84c;
@@ -497,7 +418,7 @@ export default function Proposal() {
 
         .pay-label {
           display: block;
-          font-size: 12px;
+          font-size: 14px;
           font-weight: 700;
           letter-spacing: 0.08em;
           color: #ffffff;
@@ -506,7 +427,7 @@ export default function Proposal() {
         }
 
         .pay-desc {
-          font-size: 12px;
+          font-size: 14px;
           font-weight: 300;
           color: #d0d0d0;
           line-height: 1.6;
@@ -514,10 +435,15 @@ export default function Proposal() {
 
         .pay-note {
           margin-top: 16px;
-          font-size: 13px;
+          font-size: 15px;
           font-weight: 300;
           color: #d0d0d0;
           letter-spacing: 0.01em;
+        }
+
+        .pay-note strong {
+          font-weight: 600;
+          color: #ffffff;
         }
 
         .platform-card {
@@ -536,14 +462,14 @@ export default function Proposal() {
         }
 
         .platform-desc {
-          font-size: 13px;
+          font-size: 15px;
           font-weight: 300;
           color: #d0d0d0;
           line-height: 1.6;
         }
 
         .platform-cost {
-          font-size: 13px;
+          font-size: 15px;
           font-weight: 600;
           color: #c9a84c;
           margin-top: 4px;
@@ -553,7 +479,7 @@ export default function Proposal() {
           padding: 20px 24px;
           background: #21242a;
           border-left: 2px solid #c9a84c;
-          font-size: 14px;
+          font-size: 16px;
           font-weight: 300;
           color: #d8d8d8;
           line-height: 1.7;
@@ -619,13 +545,13 @@ export default function Proposal() {
         }
 
         .hww-title {
-          font-size: 15px;
+          font-size: 17px;
           font-weight: 600;
           color: #ffffff;
         }
 
         .hww-text {
-          font-size: 13px;
+          font-size: 15px;
           font-weight: 300;
           color: #d0d0d0;
           line-height: 1.6;

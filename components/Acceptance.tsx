@@ -1,41 +1,35 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
+import { useForm } from "@formspree/react";
 
 export default function Acceptance() {
   const router = useRouter();
+  const [state, handleFormspree] = useForm("mnjyzapy");
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [agreed, setAgreed] = useState(false);
-  const [status, setStatus] = useState<"idle" | "submitting" | "error">("idle");
 
   const ready = name.trim() !== "" && email.trim() !== "" && agreed;
+  const status = state.submitting ? "submitting" : state.errors ? "error" : "idle";
+
+  useEffect(() => {
+    if (state.succeeded) {
+      router.push("/thank-you");
+    }
+  }, [state.succeeded, router]);
 
   async function handleSubmit() {
     if (!ready) return;
-    setStatus("submitting");
-    try {
-      const res = await fetch("https://formspree.io/f/mnjyzapy", {
-        method: "POST",
-        headers: { Accept: "application/json", "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name,
-          email,
-          accepted: "Yes",
-          proposal: "Anchor Mountain Website Build Proposal",
-          amount: "$23,800 CAD",
-          timestamp: new Date().toLocaleString("en-CA"),
-        }),
-      });
-      if (res.ok) {
-        router.push("/thank-you");
-      } else {
-        setStatus("error");
-      }
-    } catch {
-      setStatus("error");
-    }
+    await handleFormspree({
+      name,
+      email,
+      accepted: "Yes",
+      proposal: "Anchor Mountain Website Build Proposal",
+      amount: "$23,800 CAD",
+      timestamp: new Date().toLocaleString("en-CA"),
+    } as Record<string, string>);
   }
 
   return (

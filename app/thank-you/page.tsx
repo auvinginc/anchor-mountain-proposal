@@ -38,15 +38,12 @@ export default function ThankYou() {
       <div className="ty-mist" />
 
       <div className="ty-content">
-        <h1 className="ty-line-1">The harbour is open.</h1>
-        <h2 className="ty-line-2">Welcome aboard.</h2>
+        <h1 className="ty-line-1">It begins.</h1>
+        <h2 className="ty-line-2">Everything you have been building toward starts here.</h2>
         <div className="ty-rule" />
-        <p className="ty-line-3">
-          Your acceptance is confirmed. Jelani will be in touch shortly to begin
-          the build.
-        </p>
+        <p className="ty-line-3">Your acceptance is confirmed.</p>
         <div className="ty-logo">
-          <span className="ty-logo-name">AUVING</span>
+          <img src="/auving-logo.png" alt="Auving" className="ty-logo-img" />
           <span className="ty-logo-tag">Intelligence Integrated.</span>
         </div>
       </div>
@@ -142,19 +139,18 @@ export default function ThankYou() {
           display: flex;
           flex-direction: column;
           align-items: center;
-          gap: 4px;
+          gap: 16px;
         }
 
-        .ty-logo-name {
-          font-size: 16px;
-          font-weight: 700;
-          letter-spacing: 0.22em;
-          color: #ffffff;
+        .ty-logo-img {
+          height: 120px;
+          width: auto;
+          object-fit: contain;
         }
 
         .ty-logo-tag {
           font-family: "Cormorant Garamond", serif;
-          font-size: 13px;
+          font-size: 22px;
           font-style: italic;
           color: #c9a84c;
         }

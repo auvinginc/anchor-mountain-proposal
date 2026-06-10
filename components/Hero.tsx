@@ -12,8 +12,11 @@ export default function Hero() {
       tl.from(".hero-image", { opacity: 0, scale: 1.08, duration: 2.4 })
         .from(".hero-overlay", { opacity: 0, duration: 2 }, "-=2")
         .from(".mist", { opacity: 0, duration: 3 }, "-=1.8")
-        .from(".hero-line-1", { opacity: 0, y: 24, duration: 1.4 }, "-=1")
-        .from(".hero-line-2", { opacity: 0, y: 24, duration: 1.4 }, "-=0.7")
+        .from(
+          ".hero-word",
+          { opacity: 0, y: 30, duration: 1.2, stagger: 0.18 },
+          "-=0.8"
+        )
         .from(".hero-scroll", { opacity: 0, y: 12, duration: 1.2 }, "-=0.4");
 
       // Three mist banks drifting at different speeds and directions
@@ -70,8 +73,12 @@ export default function Hero() {
       <div className="mist mist-1" />
 
       <div className="hero-content">
-        <h1 className="hero-line-1">The harbour is open.</h1>
-        <h2 className="hero-line-2">The build begins.</h2>
+        <h1 className="hero-line-1">
+          <span className="hero-word">Let</span>{" "}
+          <span className="hero-word">the</span>{" "}
+          <span className="hero-word">build</span>{" "}
+          <span className="hero-word">begin.</span>
+        </h1>
       </div>
 
       <div className="hero-scroll">
@@ -168,6 +175,10 @@ export default function Hero() {
           color: #ffffff;
           line-height: 1.1;
           letter-spacing: 0.01em;
+        }
+
+        .hero-word {
+          display: inline-block;
         }
 
         .hero-line-2 {
